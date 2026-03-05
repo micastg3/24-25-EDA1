@@ -31,22 +31,12 @@ public class Fila {
             this.fila[this.posicion]=p;
             this.posicion++;
         }
-    }
-
-    public void espacioParaPersona(int espacio){
-        this.posicion++;
-        int p=posicion;
-        while(p>espacio){
-            this.fila[p]=this.fila[p-1];
-            p--;
-        }
-        this.fila[espacio]=null;
-    }
-
+    } 
+    
     public void seAtiendePersona(){
         seVaPersona(0);
     }
-
+    
     public void seVaPersona(int p){
         int i=p;
         while(i<posicion-1){
@@ -57,14 +47,20 @@ public class Fila {
         this.fila[this.posicion]=null;
 
     }
-
     public void seAburrePersona(Persona p){
         seVaPersona(buscaPersona(p));
     }
 
-    public void personaDaCosas (Persona p1, Persona p2){
-        p1.darCosas(p2);
+    public void crearEspacioParaPersona(int espacio){
+        this.posicion++;
+        int p=posicion;
+        while(p>espacio){
+            this.fila[p]=this.fila[p-1];
+            p--;
+        }
+        this.fila[espacio]=null;
     }
+
 
     public void colarseLicitamente(Persona p1, Persona p2){
         int espacio=this.buscaPersona(p2);
@@ -91,6 +87,11 @@ public class Fila {
             s++;
         }
     }
+
+   public void personaDaCosas (Persona p1, Persona p2){
+        p1.darCosas(p2);
+    }
+
 
     public void mostrarFila(){
         System.out.println("La fila está formada por:");
