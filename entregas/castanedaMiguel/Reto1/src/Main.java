@@ -27,7 +27,7 @@ public class Main {
         fila.llegaPersona(p4);
         System.out.println("Caso 5. Persona da cosas a otra");
         fila.mostrarFila();
-        fila.personaDaCosas(p3,p4);
+        fila.personaDaSusCosas(p3,p4);
         fila.mostrarFila();
 
         Persona p5=new Persona (1);

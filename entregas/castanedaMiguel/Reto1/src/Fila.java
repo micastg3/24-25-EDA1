@@ -64,14 +64,14 @@ public class Fila {
 
     public void colarseLicitamente(Persona p1, Persona p2){
         int espacio=this.buscaPersona(p2);
-        espacioParaPersona(espacio+1);
+        crearEspacioParaPersona(espacio+1);
 
         this.fila[espacio+1]=p1;
 
     }
 
     public void colarseIlicitamente(Persona p, int espacio){
-        espacioParaPersona(espacio);
+        crearEspacioParaPersona(espacio);
         this.fila[espacio]=p;
 
     }
@@ -88,7 +88,7 @@ public class Fila {
         }
     }
 
-   public void personaDaCosas (Persona p1, Persona p2){
+   public void personaDaSusCosas (Persona p1, Persona p2){
         p1.darCosas(p2);
     }
 
